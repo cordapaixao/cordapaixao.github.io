@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cor da Paixão - Buquês Especiais</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Cor <span>da Paixão</span></a>
+            <button class="mobile-menu-btn" aria-label="Abrir menu mobile">☰</button>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button id="theme-toggle" aria-label="Alternar modo claro/escuro">
+                <i class="fas fa-moon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Buquês que Falam por Si</h1>
+                <p>Descubra nossa coleção exclusiva feita com amor e cuidado para expressar seus sentimentos de forma única.</p>
+                <a href="#produtos" class="btn">Ver Coleção</a>
+            </div>
+        </section>
+    
+        <section id="produtos">
+            <h2 class="section-title">Nossos Destaques</h2>
+            <div class="products-container">
+            </div>
+        </section>
+    
+        <section id="sobre" class="about">
+            <div class="about-container">
+                <div class="about-img">
+                    <img src="assets/logo_grande.png" alt="Florista profissional arranjando buquê de flores em mesa de trabalho" />
+                </div>
+                <div class="about-content">
+                    <h2>Sobre a Cor da Paixão</h2>
+                    <p>Há mais de 3 anos transformando sentimentos em arte floral. Cada buquê é cuidadosamente elaborado para oferecer beleza e emoção.</p>
+                    <p>Nosso compromisso é trazer beleza, emoção e significado para suas expressões de amor, gratidão e celebração.</p>
+                    <p>Visualize nossos produtos e deixe seu amor florescer com nosso ambiente inspirador e atendimento personalizado.</p>
+                    <a href="#contato" class="btn">Visite-nos</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+<footer id="contato">
+        <section>
+        <div class="footer-container">
+            <div class="footer-about">
+                <div class="footer-logo">Entre em Contato com <span> Cor da Paixão</span></div>
+                <p>Transformando emoções em arte floral desde 2022.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/cordapaixao/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="http://wa.me/+558893689419" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+    
+            <div class="footer-links">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+             <p class="dev-credit">Criado por <a href="https://wa.me/+5588993744991?text=Olá%21%20Visitei%20um%20site%20criado%20por%20você%20e%20queria%20falar%20mais%20com%20você" target="_blank" class="dev-name">Eduardo Holanda</a></p>
+             <div class="social-links">
+                  <a href="https://www.linkedin.com/in/eduardo-holanda-jacinto/" aria-label="Linkedin"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        </section>
+    </footer>
+    
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="close-modal" aria-label="Fechar modal">&times;</button>
+            <div class="modal-body">
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
