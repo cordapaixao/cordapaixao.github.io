@@ -2,11 +2,11 @@
 const products = [
     {
         name: "Buquê P 6 rosas",
-        price: "R$ 65,90",
+        price: "R$ 65,00",
         description: "Buquê perfeito para declarações de amor. Cada rosa é cuidadosamente selecionada para garantir durabilidade e beleza.",
         details: "Contém 6 rosas frescas\nEmbalagem com papel premium\nInclui cartão personalizado\nTamanho aproximado: 30cm de altura",
-        image: "./assets/buque_P.jpg", 
-        modalImage: "./assets/buque_P_modal.jpg",
+        image: "./assets/buque_6_rosas.jpg", 
+        modalImage: "./assets/buque_6_rosas_modal.jpg",
         alt: "Buquê romântico de 6 rosas vermelhas e brancas"
     },
     {
@@ -20,7 +20,7 @@ const products = [
     },
     {
         name: "Buquê G 25 rosas",
-        price: "R$ 125,90",
+        price: "R$ 125,00",
         description: "Elegância e sofisticação em um buquê minimalista e atemporal, perfeito para casamentos, formaturas ou eventos especiais que exigem um toque de classe.",
         details: "Contém 25 rosas\nFlores complementares\nEmbalagem luxuosa com papel acetinado\nTamanho aproximado: 60cm de altura",
         image: "./assets/buque_25.jpg",
@@ -190,4 +190,5 @@ document.addEventListener('DOMContentLoaded', () => {
             icon.classList.add('fa-moon');
         }
     });
+
 });
